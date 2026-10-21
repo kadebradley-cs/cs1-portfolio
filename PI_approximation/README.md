@@ -11,14 +11,15 @@ Using input from the user
 Using log arithmetic (parentheses, exponents, etc.)
 
 ## What I learned
-...
-..
-.
+I learned how to use while loops
+I learned how to properly use parentheses in log arithmetic
+I learned how to build a table with numbers
 
 
 ## Future Improvements
-...
-...
+I can improve by making my output look cleaner.
+I can improve by making more comments.
+
 
 
 ## Author
