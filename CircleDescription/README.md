@@ -1,17 +1,17 @@
-#Hello
+# Hello
 
-##Description
+## Description
 This program is called Circle Description. It finds the circumference and area of a circle for the user.
 
-##Skills practiced:
+## Skills practiced:
 
 
 
-##What I learned:
+## What I learned:
 
 
 
-##Future Improvements:
+## Future Improvements:
 
 
 
