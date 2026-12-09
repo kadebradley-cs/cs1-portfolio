@@ -3,7 +3,7 @@
 """This program finds the circumference and area of a circle for the user."""
 
 
-print("My name is Kade Bradley.")
+print("My nmae is Kade Bradley.")
 
 print("My major is Computer Science")
 
