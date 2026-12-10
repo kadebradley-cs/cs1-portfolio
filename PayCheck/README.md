@@ -7,11 +7,11 @@ This program is called PayCheck. It takes the user's weekly hours and hourly rat
 Using simple formulas,
 using defined variables
 ## What I learned:
-
-
+If statements, 
+rejecting negative numbers
 
 ## Future Improvements:
-
+Use bigger if functions and advance my formulas.
 
 
 ##Author
