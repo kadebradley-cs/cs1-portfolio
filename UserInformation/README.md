@@ -8,7 +8,7 @@ Defining a class method,
 using the function display
 
 ## What I learned:
-How to use a list of names and passwords and tell the user if their login is valid or invalid.
+How to output a layout of the information the user provides.
 
 
 ## Future Improvements:
