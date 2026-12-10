@@ -8,7 +8,7 @@ This program is called UsernameAndPassword. It asks the for their username and p
 
 
 ## What I learned:
-
+How to use a list of names and passwords and tell the user if their login is valid or invalid.
 
 
 ## Future Improvements:
