@@ -12,7 +12,7 @@ How to use a list of names and passwords and tell the user if their login is val
 
 
 ## Future Improvements:
-
+Use this skill to possibly enhance security measures on an application.
 
 
 ##Author
