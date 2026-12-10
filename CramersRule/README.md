@@ -5,8 +5,8 @@ This program is called CramersRule. It takes a 3x3 array and returns the determi
 then uses cramer's rule to find the solution, if there is one.
 
 ## Skills practiced:
-
-
+Using matrices
+Calling functions
 
 ## What I learned:
 
