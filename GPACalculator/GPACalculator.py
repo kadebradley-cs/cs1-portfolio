@@ -51,17 +51,23 @@ class Course:
             points = 0 * self.credit
         return points
         
-    course = int(input("How many courses did you take? "))
+    courses = int(input("How many courses did you take? "))
+    if courses < 1:
+        raise ValueError("Number of courses must be a positive integer")
     
     
     
-    
-    
-    
-    
-    
-    
-    
+    counter = 0
+    course = []
+    grades = []
+    for counter in range(course):
+        name = input("What is the name of course {counter}? ")
+        grade = int(input("What grade did you get? "))
+        credit = int(input("How many credits is course {counter}? "))
+        grades += grade
+        name = name.upper()
+        grade = grade.upper()
+        
     
     
     
