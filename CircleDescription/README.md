@@ -8,11 +8,11 @@ Using strings
 Using floats
 Finding the radius of a circle
 ## What I learned:
-How to use 
-
+How to use basic formulas to provide the user with an answer.
+How to print the output neatly and spaced out.
 
 ## Future Improvements:
-
+Use more advanced and quicker methods to make my programs look nicer and run quicker.
 
 
 ##Author
